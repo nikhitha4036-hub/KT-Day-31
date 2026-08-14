@@ -1,0 +1,7 @@
+.site-shell { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }.page-wrap { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
+.eyebrow { color: var(--blue); font-size: .77rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+.section-heading { max-width: 680px; margin-bottom: 42px; }.section-heading h2 { margin: 10px 0 12px; }.section-heading p { color: var(--muted); }
+.button-primary, .button-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 20px; border: 1px solid transparent; border-radius: 5px; font-weight: 700; text-decoration: none; transition: transform 160ms ease, background 160ms ease; }
+.button-primary { color: #fff; background: var(--blue); }.button-primary:hover { background: var(--blue-dark); transform: translateY(-1px); }.button-secondary { color: var(--ink); background: #fff; border-color: var(--line); }.button-secondary:hover { background: var(--blue-soft); }
+@media (max-width: 700px) { .page-wrap { width: min(100% - 32px, 1180px); } }
